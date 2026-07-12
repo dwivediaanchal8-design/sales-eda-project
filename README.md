@@ -21,39 +21,6 @@ The project was developed as a beginner-level Data Analysis project to learn the
 * Visualize trends and patterns.
 * Extract meaningful business insights.
 
----
-
-## Dataset Information
-
-The dataset contains sales transaction records with the following fields:
-
-* ORDERNUMBER
-* QUANTITYORDERED
-* PRICEEACH
-* ORDERLINENUMBER
-* SALES
-* ORDERDATE
-* STATUS
-* QTR_ID
-* MONTH_ID
-* YEAR_ID
-* PRODUCTLINE
-* MSRP
-* PRODUCTCODE
-* CUSTOMERNAME
-* PHONE
-* ADDRESSLINE1
-* ADDRESSLINE2
-* CITY
-* STATE
-* POSTALCODE
-* COUNTRY
-* TERRITORY
-* CONTACTLASTNAME
-* CONTACTFIRSTNAME
-* DEALSIZE
-
----
 
 ## Technologies Used
 
@@ -145,33 +112,6 @@ Created visualizations including:
 
 * Examined relationships between numerical variables.
 * Visualized correlations using a heatmap.
-
----
-
-## Key Insights
-
-1. Sales performance varies significantly across different countries.
-2. Some product lines contribute more revenue than others.
-3. Large deal sizes generate a substantial portion of total sales.
-4. Monthly sales patterns indicate seasonal trends.
-5. Certain numerical features show strong correlations.
-6. Business performance changes across years and quarters.
-7. Customer purchasing behavior varies across product categories.
-
----
-
-## Skills Demonstrated
-
-* Data Cleaning
-* Data Wrangling
-* Exploratory Data Analysis (EDA)
-* Data Visualization
-* Statistical Analysis
-* Business Insight Generation
-* Pandas Operations
-* GroupBy Analysis
-* Correlation Analysis
-* Git and GitHub
 
 ---
 
